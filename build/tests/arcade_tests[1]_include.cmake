@@ -1,0 +1,5 @@
+if(EXISTS "/home/ubuntu/lab14/build/tests/arcade_tests[1]_tests.cmake")
+  include("/home/ubuntu/lab14/build/tests/arcade_tests[1]_tests.cmake")
+else()
+  add_test(arcade_tests_NOT_BUILT arcade_tests_NOT_BUILT)
+endif()

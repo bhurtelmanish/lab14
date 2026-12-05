@@ -1,0 +1,7 @@
+add_test([=[ScoreTest.HangmanScoreUsesMissesLeftAndWordLength]=]  /home/ubuntu/lab14/build/tests/score_tests [==[--gtest_filter=ScoreTest.HangmanScoreUsesMissesLeftAndWordLength]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[ScoreTest.HangmanScoreUsesMissesLeftAndWordLength]=]  PROPERTIES WORKING_DIRECTORY /home/ubuntu/lab14/build/tests SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+add_test([=[ScoreTest.DungeonScoreUsesItemsAndHealth]=]  /home/ubuntu/lab14/build/tests/score_tests [==[--gtest_filter=ScoreTest.DungeonScoreUsesItemsAndHealth]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[ScoreTest.DungeonScoreUsesItemsAndHealth]=]  PROPERTIES WORKING_DIRECTORY /home/ubuntu/lab14/build/tests SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+add_test([=[ScoreTest.MinesweeperScoreAddsABonusForAWin]=]  /home/ubuntu/lab14/build/tests/score_tests [==[--gtest_filter=ScoreTest.MinesweeperScoreAddsABonusForAWin]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[ScoreTest.MinesweeperScoreAddsABonusForAWin]=]  PROPERTIES WORKING_DIRECTORY /home/ubuntu/lab14/build/tests SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+set(  score_tests_TESTS ScoreTest.HangmanScoreUsesMissesLeftAndWordLength ScoreTest.DungeonScoreUsesItemsAndHealth ScoreTest.MinesweeperScoreAddsABonusForAWin)

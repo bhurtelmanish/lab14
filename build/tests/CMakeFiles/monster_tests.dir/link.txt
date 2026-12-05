@@ -1,0 +1,1 @@
+/usr/bin/c++ -g CMakeFiles/monster_tests.dir/test_monster.cpp.o -o monster_tests  ../libarcade_lib.a ../lib/libgtest_main.a ../lib/libgtest.a 

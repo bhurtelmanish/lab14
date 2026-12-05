@@ -1,0 +1,1704 @@
+Start testing: Dec 05 01:27 UTC
+----------------------------------------------------------
+1/63 Testing: BoardTest.AdjacentCountsOnKnownLayout
+1/63 Test: BoardTest.AdjacentCountsOnKnownLayout
+Command: "/home/ubuntu/lab14/build/tests/minesweeper_tests" "--gtest_filter=BoardTest.AdjacentCountsOnKnownLayout" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"BoardTest.AdjacentCountsOnKnownLayout" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BoardTest.AdjacentCountsOnKnownLayout
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BoardTest
+[ RUN      ] BoardTest.AdjacentCountsOnKnownLayout
+[       OK ] BoardTest.AdjacentCountsOnKnownLayout (0 ms)
+[----------] 1 test from BoardTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"BoardTest.AdjacentCountsOnKnownLayout" end time: Dec 05 01:27 UTC
+"BoardTest.AdjacentCountsOnKnownLayout" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/63 Testing: BoardTest.FlagTogglesOnAndOff
+2/63 Test: BoardTest.FlagTogglesOnAndOff
+Command: "/home/ubuntu/lab14/build/tests/minesweeper_tests" "--gtest_filter=BoardTest.FlagTogglesOnAndOff" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"BoardTest.FlagTogglesOnAndOff" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BoardTest.FlagTogglesOnAndOff
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BoardTest
+[ RUN      ] BoardTest.FlagTogglesOnAndOff
+[       OK ] BoardTest.FlagTogglesOnAndOff (0 ms)
+[----------] 1 test from BoardTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"BoardTest.FlagTogglesOnAndOff" end time: Dec 05 01:27 UTC
+"BoardTest.FlagTogglesOnAndOff" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/63 Testing: BoardTest.WinOnTwoByTwoBoard
+3/63 Test: BoardTest.WinOnTwoByTwoBoard
+Command: "/home/ubuntu/lab14/build/tests/minesweeper_tests" "--gtest_filter=BoardTest.WinOnTwoByTwoBoard" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"BoardTest.WinOnTwoByTwoBoard" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BoardTest.WinOnTwoByTwoBoard
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BoardTest
+[ RUN      ] BoardTest.WinOnTwoByTwoBoard
+[       OK ] BoardTest.WinOnTwoByTwoBoard (0 ms)
+[----------] 1 test from BoardTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"BoardTest.WinOnTwoByTwoBoard" end time: Dec 05 01:27 UTC
+"BoardTest.WinOnTwoByTwoBoard" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/63 Testing: BoardTest.RevealingAMineReportsIt
+4/63 Test: BoardTest.RevealingAMineReportsIt
+Command: "/home/ubuntu/lab14/build/tests/minesweeper_tests" "--gtest_filter=BoardTest.RevealingAMineReportsIt" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"BoardTest.RevealingAMineReportsIt" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BoardTest.RevealingAMineReportsIt
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BoardTest
+[ RUN      ] BoardTest.RevealingAMineReportsIt
+[       OK ] BoardTest.RevealingAMineReportsIt (0 ms)
+[----------] 1 test from BoardTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"BoardTest.RevealingAMineReportsIt" end time: Dec 05 01:27 UTC
+"BoardTest.RevealingAMineReportsIt" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/63 Testing: BoardTest.FloodFillOpensWholeEmptyRegion
+5/63 Test: BoardTest.FloodFillOpensWholeEmptyRegion
+Command: "/home/ubuntu/lab14/build/tests/minesweeper_tests" "--gtest_filter=BoardTest.FloodFillOpensWholeEmptyRegion" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"BoardTest.FloodFillOpensWholeEmptyRegion" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BoardTest.FloodFillOpensWholeEmptyRegion
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BoardTest
+[ RUN      ] BoardTest.FloodFillOpensWholeEmptyRegion
+[       OK ] BoardTest.FloodFillOpensWholeEmptyRegion (0 ms)
+[----------] 1 test from BoardTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"BoardTest.FloodFillOpensWholeEmptyRegion" end time: Dec 05 01:27 UTC
+"BoardTest.FloodFillOpensWholeEmptyRegion" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/63 Testing: BoardTest.FlaggedSquaresAreNotRevealed
+6/63 Test: BoardTest.FlaggedSquaresAreNotRevealed
+Command: "/home/ubuntu/lab14/build/tests/minesweeper_tests" "--gtest_filter=BoardTest.FlaggedSquaresAreNotRevealed" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"BoardTest.FlaggedSquaresAreNotRevealed" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BoardTest.FlaggedSquaresAreNotRevealed
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BoardTest
+[ RUN      ] BoardTest.FlaggedSquaresAreNotRevealed
+[       OK ] BoardTest.FlaggedSquaresAreNotRevealed (0 ms)
+[----------] 1 test from BoardTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"BoardTest.FlaggedSquaresAreNotRevealed" end time: Dec 05 01:27 UTC
+"BoardTest.FlaggedSquaresAreNotRevealed" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/63 Testing: ScoreTest.HangmanScoreUsesMissesLeftAndWordLength
+7/63 Test: ScoreTest.HangmanScoreUsesMissesLeftAndWordLength
+Command: "/home/ubuntu/lab14/build/tests/score_tests" "--gtest_filter=ScoreTest.HangmanScoreUsesMissesLeftAndWordLength" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"ScoreTest.HangmanScoreUsesMissesLeftAndWordLength" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ScoreTest.HangmanScoreUsesMissesLeftAndWordLength
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScoreTest
+[ RUN      ] ScoreTest.HangmanScoreUsesMissesLeftAndWordLength
+[       OK ] ScoreTest.HangmanScoreUsesMissesLeftAndWordLength (0 ms)
+[----------] 1 test from ScoreTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.05 sec
+----------------------------------------------------------
+Test Passed.
+"ScoreTest.HangmanScoreUsesMissesLeftAndWordLength" end time: Dec 05 01:27 UTC
+"ScoreTest.HangmanScoreUsesMissesLeftAndWordLength" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/63 Testing: ScoreTest.DungeonScoreUsesItemsAndHealth
+8/63 Test: ScoreTest.DungeonScoreUsesItemsAndHealth
+Command: "/home/ubuntu/lab14/build/tests/score_tests" "--gtest_filter=ScoreTest.DungeonScoreUsesItemsAndHealth" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"ScoreTest.DungeonScoreUsesItemsAndHealth" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ScoreTest.DungeonScoreUsesItemsAndHealth
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScoreTest
+[ RUN      ] ScoreTest.DungeonScoreUsesItemsAndHealth
+[       OK ] ScoreTest.DungeonScoreUsesItemsAndHealth (0 ms)
+[----------] 1 test from ScoreTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ScoreTest.DungeonScoreUsesItemsAndHealth" end time: Dec 05 01:27 UTC
+"ScoreTest.DungeonScoreUsesItemsAndHealth" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/63 Testing: ScoreTest.MinesweeperScoreAddsABonusForAWin
+9/63 Test: ScoreTest.MinesweeperScoreAddsABonusForAWin
+Command: "/home/ubuntu/lab14/build/tests/score_tests" "--gtest_filter=ScoreTest.MinesweeperScoreAddsABonusForAWin" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"ScoreTest.MinesweeperScoreAddsABonusForAWin" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ScoreTest.MinesweeperScoreAddsABonusForAWin
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScoreTest
+[ RUN      ] ScoreTest.MinesweeperScoreAddsABonusForAWin
+[       OK ] ScoreTest.MinesweeperScoreAddsABonusForAWin (0 ms)
+[----------] 1 test from ScoreTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ScoreTest.MinesweeperScoreAddsABonusForAWin" end time: Dec 05 01:27 UTC
+"ScoreTest.MinesweeperScoreAddsABonusForAWin" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/63 Testing: CardTest.ToStringUsesShortNames
+10/63 Test: CardTest.ToStringUsesShortNames
+Command: "/home/ubuntu/lab14/build/tests/deck_tests" "--gtest_filter=CardTest.ToStringUsesShortNames" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"CardTest.ToStringUsesShortNames" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = CardTest.ToStringUsesShortNames
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from CardTest
+[ RUN      ] CardTest.ToStringUsesShortNames
+[       OK ] CardTest.ToStringUsesShortNames (0 ms)
+[----------] 1 test from CardTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"CardTest.ToStringUsesShortNames" end time: Dec 05 01:27 UTC
+"CardTest.ToStringUsesShortNames" time elapsed: 00:00:00
+----------------------------------------------------------
+
+11/63 Testing: DeckTest.NewDeckHasFiftyTwoCards
+11/63 Test: DeckTest.NewDeckHasFiftyTwoCards
+Command: "/home/ubuntu/lab14/build/tests/deck_tests" "--gtest_filter=DeckTest.NewDeckHasFiftyTwoCards" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"DeckTest.NewDeckHasFiftyTwoCards" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = DeckTest.NewDeckHasFiftyTwoCards
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from DeckTest
+[ RUN      ] DeckTest.NewDeckHasFiftyTwoCards
+[       OK ] DeckTest.NewDeckHasFiftyTwoCards (0 ms)
+[----------] 1 test from DeckTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"DeckTest.NewDeckHasFiftyTwoCards" end time: Dec 05 01:27 UTC
+"DeckTest.NewDeckHasFiftyTwoCards" time elapsed: 00:00:00
+----------------------------------------------------------
+
+12/63 Testing: DeckTest.DealsEveryCardExactlyOnce
+12/63 Test: DeckTest.DealsEveryCardExactlyOnce
+Command: "/home/ubuntu/lab14/build/tests/deck_tests" "--gtest_filter=DeckTest.DealsEveryCardExactlyOnce" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"DeckTest.DealsEveryCardExactlyOnce" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = DeckTest.DealsEveryCardExactlyOnce
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from DeckTest
+[ RUN      ] DeckTest.DealsEveryCardExactlyOnce
+[       OK ] DeckTest.DealsEveryCardExactlyOnce (0 ms)
+[----------] 1 test from DeckTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"DeckTest.DealsEveryCardExactlyOnce" end time: Dec 05 01:27 UTC
+"DeckTest.DealsEveryCardExactlyOnce" time elapsed: 00:00:00
+----------------------------------------------------------
+
+13/63 Testing: DeckTest.ShufflePreservesTheCards
+13/63 Test: DeckTest.ShufflePreservesTheCards
+Command: "/home/ubuntu/lab14/build/tests/deck_tests" "--gtest_filter=DeckTest.ShufflePreservesTheCards" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"DeckTest.ShufflePreservesTheCards" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = DeckTest.ShufflePreservesTheCards
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from DeckTest
+[ RUN      ] DeckTest.ShufflePreservesTheCards
+[       OK ] DeckTest.ShufflePreservesTheCards (0 ms)
+[----------] 1 test from DeckTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"DeckTest.ShufflePreservesTheCards" end time: Dec 05 01:27 UTC
+"DeckTest.ShufflePreservesTheCards" time elapsed: 00:00:00
+----------------------------------------------------------
+
+14/63 Testing: DeckTest.CopyIsIndependentOfTheOriginal
+14/63 Test: DeckTest.CopyIsIndependentOfTheOriginal
+Command: "/home/ubuntu/lab14/build/tests/deck_tests" "--gtest_filter=DeckTest.CopyIsIndependentOfTheOriginal" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"DeckTest.CopyIsIndependentOfTheOriginal" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = DeckTest.CopyIsIndependentOfTheOriginal
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from DeckTest
+[ RUN      ] DeckTest.CopyIsIndependentOfTheOriginal
+[       OK ] DeckTest.CopyIsIndependentOfTheOriginal (0 ms)
+[----------] 1 test from DeckTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"DeckTest.CopyIsIndependentOfTheOriginal" end time: Dec 05 01:27 UTC
+"DeckTest.CopyIsIndependentOfTheOriginal" time elapsed: 00:00:00
+----------------------------------------------------------
+
+15/63 Testing: DeckTest.AssignmentCopiesAndKeepsDecksIndependent
+15/63 Test: DeckTest.AssignmentCopiesAndKeepsDecksIndependent
+Command: "/home/ubuntu/lab14/build/tests/deck_tests" "--gtest_filter=DeckTest.AssignmentCopiesAndKeepsDecksIndependent" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"DeckTest.AssignmentCopiesAndKeepsDecksIndependent" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = DeckTest.AssignmentCopiesAndKeepsDecksIndependent
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from DeckTest
+[ RUN      ] DeckTest.AssignmentCopiesAndKeepsDecksIndependent
+[       OK ] DeckTest.AssignmentCopiesAndKeepsDecksIndependent (0 ms)
+[----------] 1 test from DeckTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"DeckTest.AssignmentCopiesAndKeepsDecksIndependent" end time: Dec 05 01:27 UTC
+"DeckTest.AssignmentCopiesAndKeepsDecksIndependent" time elapsed: 00:00:00
+----------------------------------------------------------
+
+16/63 Testing: DeckTest.SelfAssignmentIsSafe
+16/63 Test: DeckTest.SelfAssignmentIsSafe
+Command: "/home/ubuntu/lab14/build/tests/deck_tests" "--gtest_filter=DeckTest.SelfAssignmentIsSafe" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"DeckTest.SelfAssignmentIsSafe" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = DeckTest.SelfAssignmentIsSafe
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from DeckTest
+[ RUN      ] DeckTest.SelfAssignmentIsSafe
+[       OK ] DeckTest.SelfAssignmentIsSafe (0 ms)
+[----------] 1 test from DeckTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.05 sec
+----------------------------------------------------------
+Test Passed.
+"DeckTest.SelfAssignmentIsSafe" end time: Dec 05 01:27 UTC
+"DeckTest.SelfAssignmentIsSafe" time elapsed: 00:00:00
+----------------------------------------------------------
+
+17/63 Testing: CardOperatorTest.EqualityComparesRankAndSuit
+17/63 Test: CardOperatorTest.EqualityComparesRankAndSuit
+Command: "/home/ubuntu/lab14/build/tests/hand_tests" "--gtest_filter=CardOperatorTest.EqualityComparesRankAndSuit" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"CardOperatorTest.EqualityComparesRankAndSuit" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = CardOperatorTest.EqualityComparesRankAndSuit
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from CardOperatorTest
+[ RUN      ] CardOperatorTest.EqualityComparesRankAndSuit
+[       OK ] CardOperatorTest.EqualityComparesRankAndSuit (0 ms)
+[----------] 1 test from CardOperatorTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"CardOperatorTest.EqualityComparesRankAndSuit" end time: Dec 05 01:27 UTC
+"CardOperatorTest.EqualityComparesRankAndSuit" time elapsed: 00:00:00
+----------------------------------------------------------
+
+18/63 Testing: CardOperatorTest.NotEqualComesFromEquality
+18/63 Test: CardOperatorTest.NotEqualComesFromEquality
+Command: "/home/ubuntu/lab14/build/tests/hand_tests" "--gtest_filter=CardOperatorTest.NotEqualComesFromEquality" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"CardOperatorTest.NotEqualComesFromEquality" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = CardOperatorTest.NotEqualComesFromEquality
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from CardOperatorTest
+[ RUN      ] CardOperatorTest.NotEqualComesFromEquality
+[       OK ] CardOperatorTest.NotEqualComesFromEquality (0 ms)
+[----------] 1 test from CardOperatorTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"CardOperatorTest.NotEqualComesFromEquality" end time: Dec 05 01:27 UTC
+"CardOperatorTest.NotEqualComesFromEquality" time elapsed: 00:00:00
+----------------------------------------------------------
+
+19/63 Testing: CardOperatorTest.OrderIsRankThenSuit
+19/63 Test: CardOperatorTest.OrderIsRankThenSuit
+Command: "/home/ubuntu/lab14/build/tests/hand_tests" "--gtest_filter=CardOperatorTest.OrderIsRankThenSuit" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"CardOperatorTest.OrderIsRankThenSuit" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = CardOperatorTest.OrderIsRankThenSuit
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from CardOperatorTest
+[ RUN      ] CardOperatorTest.OrderIsRankThenSuit
+[       OK ] CardOperatorTest.OrderIsRankThenSuit (0 ms)
+[----------] 1 test from CardOperatorTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"CardOperatorTest.OrderIsRankThenSuit" end time: Dec 05 01:27 UTC
+"CardOperatorTest.OrderIsRankThenSuit" time elapsed: 00:00:00
+----------------------------------------------------------
+
+20/63 Testing: CardOperatorTest.StreamWritesShortText
+20/63 Test: CardOperatorTest.StreamWritesShortText
+Command: "/home/ubuntu/lab14/build/tests/hand_tests" "--gtest_filter=CardOperatorTest.StreamWritesShortText" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"CardOperatorTest.StreamWritesShortText" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = CardOperatorTest.StreamWritesShortText
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from CardOperatorTest
+[ RUN      ] CardOperatorTest.StreamWritesShortText
+[       OK ] CardOperatorTest.StreamWritesShortText (0 ms)
+[----------] 1 test from CardOperatorTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"CardOperatorTest.StreamWritesShortText" end time: Dec 05 01:27 UTC
+"CardOperatorTest.StreamWritesShortText" time elapsed: 00:00:00
+----------------------------------------------------------
+
+21/63 Testing: HandTest.StartsEmpty
+21/63 Test: HandTest.StartsEmpty
+Command: "/home/ubuntu/lab14/build/tests/hand_tests" "--gtest_filter=HandTest.StartsEmpty" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"HandTest.StartsEmpty" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = HandTest.StartsEmpty
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from HandTest
+[ RUN      ] HandTest.StartsEmpty
+[       OK ] HandTest.StartsEmpty (0 ms)
+[----------] 1 test from HandTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"HandTest.StartsEmpty" end time: Dec 05 01:27 UTC
+"HandTest.StartsEmpty" time elapsed: 00:00:00
+----------------------------------------------------------
+
+22/63 Testing: HandTest.PlusEqualsAppendsInOrder
+22/63 Test: HandTest.PlusEqualsAppendsInOrder
+Command: "/home/ubuntu/lab14/build/tests/hand_tests" "--gtest_filter=HandTest.PlusEqualsAppendsInOrder" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"HandTest.PlusEqualsAppendsInOrder" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = HandTest.PlusEqualsAppendsInOrder
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from HandTest
+[ RUN      ] HandTest.PlusEqualsAppendsInOrder
+[       OK ] HandTest.PlusEqualsAppendsInOrder (0 ms)
+[----------] 1 test from HandTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"HandTest.PlusEqualsAppendsInOrder" end time: Dec 05 01:27 UTC
+"HandTest.PlusEqualsAppendsInOrder" time elapsed: 00:00:00
+----------------------------------------------------------
+
+23/63 Testing: HandTest.PlusEqualsReturnsTheSameHand
+23/63 Test: HandTest.PlusEqualsReturnsTheSameHand
+Command: "/home/ubuntu/lab14/build/tests/hand_tests" "--gtest_filter=HandTest.PlusEqualsReturnsTheSameHand" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"HandTest.PlusEqualsReturnsTheSameHand" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = HandTest.PlusEqualsReturnsTheSameHand
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from HandTest
+[ RUN      ] HandTest.PlusEqualsReturnsTheSameHand
+[       OK ] HandTest.PlusEqualsReturnsTheSameHand (0 ms)
+[----------] 1 test from HandTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"HandTest.PlusEqualsReturnsTheSameHand" end time: Dec 05 01:27 UTC
+"HandTest.PlusEqualsReturnsTheSameHand" time elapsed: 00:00:00
+----------------------------------------------------------
+
+24/63 Testing: HandTest.ClearEmptiesTheHand
+24/63 Test: HandTest.ClearEmptiesTheHand
+Command: "/home/ubuntu/lab14/build/tests/hand_tests" "--gtest_filter=HandTest.ClearEmptiesTheHand" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"HandTest.ClearEmptiesTheHand" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = HandTest.ClearEmptiesTheHand
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from HandTest
+[ RUN      ] HandTest.ClearEmptiesTheHand
+[       OK ] HandTest.ClearEmptiesTheHand (0 ms)
+[----------] 1 test from HandTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"HandTest.ClearEmptiesTheHand" end time: Dec 05 01:27 UTC
+"HandTest.ClearEmptiesTheHand" time elapsed: 00:00:00
+----------------------------------------------------------
+
+25/63 Testing: HandTest.CopyIsIndependent
+25/63 Test: HandTest.CopyIsIndependent
+Command: "/home/ubuntu/lab14/build/tests/hand_tests" "--gtest_filter=HandTest.CopyIsIndependent" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"HandTest.CopyIsIndependent" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = HandTest.CopyIsIndependent
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from HandTest
+[ RUN      ] HandTest.CopyIsIndependent
+[       OK ] HandTest.CopyIsIndependent (0 ms)
+[----------] 1 test from HandTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.06 sec
+----------------------------------------------------------
+Test Passed.
+"HandTest.CopyIsIndependent" end time: Dec 05 01:27 UTC
+"HandTest.CopyIsIndependent" time elapsed: 00:00:00
+----------------------------------------------------------
+
+26/63 Testing: HandTest.StreamWritesCardsSeparatedBySpaces
+26/63 Test: HandTest.StreamWritesCardsSeparatedBySpaces
+Command: "/home/ubuntu/lab14/build/tests/hand_tests" "--gtest_filter=HandTest.StreamWritesCardsSeparatedBySpaces" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"HandTest.StreamWritesCardsSeparatedBySpaces" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = HandTest.StreamWritesCardsSeparatedBySpaces
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from HandTest
+[ RUN      ] HandTest.StreamWritesCardsSeparatedBySpaces
+[       OK ] HandTest.StreamWritesCardsSeparatedBySpaces (0 ms)
+[----------] 1 test from HandTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"HandTest.StreamWritesCardsSeparatedBySpaces" end time: Dec 05 01:27 UTC
+"HandTest.StreamWritesCardsSeparatedBySpaces" time elapsed: 00:00:00
+----------------------------------------------------------
+
+27/63 Testing: HandTest.StreamWritesNothingForAnEmptyHand
+27/63 Test: HandTest.StreamWritesNothingForAnEmptyHand
+Command: "/home/ubuntu/lab14/build/tests/hand_tests" "--gtest_filter=HandTest.StreamWritesNothingForAnEmptyHand" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"HandTest.StreamWritesNothingForAnEmptyHand" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = HandTest.StreamWritesNothingForAnEmptyHand
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from HandTest
+[ RUN      ] HandTest.StreamWritesNothingForAnEmptyHand
+[       OK ] HandTest.StreamWritesNothingForAnEmptyHand (0 ms)
+[----------] 1 test from HandTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"HandTest.StreamWritesNothingForAnEmptyHand" end time: Dec 05 01:27 UTC
+"HandTest.StreamWritesNothingForAnEmptyHand" time elapsed: 00:00:00
+----------------------------------------------------------
+
+28/63 Testing: HandValueTest.AceAndKingIsTwentyOne
+28/63 Test: HandValueTest.AceAndKingIsTwentyOne
+Command: "/home/ubuntu/lab14/build/tests/hand_tests" "--gtest_filter=HandValueTest.AceAndKingIsTwentyOne" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"HandValueTest.AceAndKingIsTwentyOne" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = HandValueTest.AceAndKingIsTwentyOne
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from HandValueTest
+[ RUN      ] HandValueTest.AceAndKingIsTwentyOne
+[       OK ] HandValueTest.AceAndKingIsTwentyOne (0 ms)
+[----------] 1 test from HandValueTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"HandValueTest.AceAndKingIsTwentyOne" end time: Dec 05 01:27 UTC
+"HandValueTest.AceAndKingIsTwentyOne" time elapsed: 00:00:00
+----------------------------------------------------------
+
+29/63 Testing: HandValueTest.FaceCardsCountTen
+29/63 Test: HandValueTest.FaceCardsCountTen
+Command: "/home/ubuntu/lab14/build/tests/hand_tests" "--gtest_filter=HandValueTest.FaceCardsCountTen" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"HandValueTest.FaceCardsCountTen" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = HandValueTest.FaceCardsCountTen
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from HandValueTest
+[ RUN      ] HandValueTest.FaceCardsCountTen
+[       OK ] HandValueTest.FaceCardsCountTen (0 ms)
+[----------] 1 test from HandValueTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"HandValueTest.FaceCardsCountTen" end time: Dec 05 01:27 UTC
+"HandValueTest.FaceCardsCountTen" time elapsed: 00:00:00
+----------------------------------------------------------
+
+30/63 Testing: HandValueTest.TwoAcesAreTwelve
+30/63 Test: HandValueTest.TwoAcesAreTwelve
+Command: "/home/ubuntu/lab14/build/tests/hand_tests" "--gtest_filter=HandValueTest.TwoAcesAreTwelve" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"HandValueTest.TwoAcesAreTwelve" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = HandValueTest.TwoAcesAreTwelve
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from HandValueTest
+[ RUN      ] HandValueTest.TwoAcesAreTwelve
+[       OK ] HandValueTest.TwoAcesAreTwelve (0 ms)
+[----------] 1 test from HandValueTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"HandValueTest.TwoAcesAreTwelve" end time: Dec 05 01:27 UTC
+"HandValueTest.TwoAcesAreTwelve" time elapsed: 00:00:00
+----------------------------------------------------------
+
+31/63 Testing: HandValueTest.BustIsTheRealTotal
+31/63 Test: HandValueTest.BustIsTheRealTotal
+Command: "/home/ubuntu/lab14/build/tests/hand_tests" "--gtest_filter=HandValueTest.BustIsTheRealTotal" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"HandValueTest.BustIsTheRealTotal" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = HandValueTest.BustIsTheRealTotal
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from HandValueTest
+[ RUN      ] HandValueTest.BustIsTheRealTotal
+[       OK ] HandValueTest.BustIsTheRealTotal (0 ms)
+[----------] 1 test from HandValueTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"HandValueTest.BustIsTheRealTotal" end time: Dec 05 01:27 UTC
+"HandValueTest.BustIsTheRealTotal" time elapsed: 00:00:00
+----------------------------------------------------------
+
+32/63 Testing: HandBlackjackTest.TwoCardTwentyOneIsBlackjack
+32/63 Test: HandBlackjackTest.TwoCardTwentyOneIsBlackjack
+Command: "/home/ubuntu/lab14/build/tests/hand_tests" "--gtest_filter=HandBlackjackTest.TwoCardTwentyOneIsBlackjack" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"HandBlackjackTest.TwoCardTwentyOneIsBlackjack" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = HandBlackjackTest.TwoCardTwentyOneIsBlackjack
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from HandBlackjackTest
+[ RUN      ] HandBlackjackTest.TwoCardTwentyOneIsBlackjack
+[       OK ] HandBlackjackTest.TwoCardTwentyOneIsBlackjack (0 ms)
+[----------] 1 test from HandBlackjackTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"HandBlackjackTest.TwoCardTwentyOneIsBlackjack" end time: Dec 05 01:27 UTC
+"HandBlackjackTest.TwoCardTwentyOneIsBlackjack" time elapsed: 00:00:00
+----------------------------------------------------------
+
+33/63 Testing: HandBlackjackTest.ThreeCardTwentyOneIsNotBlackjack
+33/63 Test: HandBlackjackTest.ThreeCardTwentyOneIsNotBlackjack
+Command: "/home/ubuntu/lab14/build/tests/hand_tests" "--gtest_filter=HandBlackjackTest.ThreeCardTwentyOneIsNotBlackjack" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"HandBlackjackTest.ThreeCardTwentyOneIsNotBlackjack" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = HandBlackjackTest.ThreeCardTwentyOneIsNotBlackjack
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from HandBlackjackTest
+[ RUN      ] HandBlackjackTest.ThreeCardTwentyOneIsNotBlackjack
+[       OK ] HandBlackjackTest.ThreeCardTwentyOneIsNotBlackjack (0 ms)
+[----------] 1 test from HandBlackjackTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"HandBlackjackTest.ThreeCardTwentyOneIsNotBlackjack" end time: Dec 05 01:27 UTC
+"HandBlackjackTest.ThreeCardTwentyOneIsNotBlackjack" time elapsed: 00:00:00
+----------------------------------------------------------
+
+34/63 Testing: HandBustTest.OverTwentyOneIsBust
+34/63 Test: HandBustTest.OverTwentyOneIsBust
+Command: "/home/ubuntu/lab14/build/tests/hand_tests" "--gtest_filter=HandBustTest.OverTwentyOneIsBust" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"HandBustTest.OverTwentyOneIsBust" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = HandBustTest.OverTwentyOneIsBust
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from HandBustTest
+[ RUN      ] HandBustTest.OverTwentyOneIsBust
+[       OK ] HandBustTest.OverTwentyOneIsBust (0 ms)
+[----------] 1 test from HandBustTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"HandBustTest.OverTwentyOneIsBust" end time: Dec 05 01:27 UTC
+"HandBustTest.OverTwentyOneIsBust" time elapsed: 00:00:00
+----------------------------------------------------------
+
+35/63 Testing: DealerTurnTest.DrawsBelowSeventeen
+35/63 Test: DealerTurnTest.DrawsBelowSeventeen
+Command: "/home/ubuntu/lab14/build/tests/blackjack_tests" "--gtest_filter=DealerTurnTest.DrawsBelowSeventeen" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"DealerTurnTest.DrawsBelowSeventeen" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = DealerTurnTest.DrawsBelowSeventeen
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from DealerTurnTest
+[ RUN      ] DealerTurnTest.DrawsBelowSeventeen
+[       OK ] DealerTurnTest.DrawsBelowSeventeen (0 ms)
+[----------] 1 test from DealerTurnTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.06 sec
+----------------------------------------------------------
+Test Passed.
+"DealerTurnTest.DrawsBelowSeventeen" end time: Dec 05 01:27 UTC
+"DealerTurnTest.DrawsBelowSeventeen" time elapsed: 00:00:00
+----------------------------------------------------------
+
+36/63 Testing: DealerTurnTest.StandsOnHardSeventeen
+36/63 Test: DealerTurnTest.StandsOnHardSeventeen
+Command: "/home/ubuntu/lab14/build/tests/blackjack_tests" "--gtest_filter=DealerTurnTest.StandsOnHardSeventeen" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"DealerTurnTest.StandsOnHardSeventeen" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = DealerTurnTest.StandsOnHardSeventeen
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from DealerTurnTest
+[ RUN      ] DealerTurnTest.StandsOnHardSeventeen
+[       OK ] DealerTurnTest.StandsOnHardSeventeen (0 ms)
+[----------] 1 test from DealerTurnTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"DealerTurnTest.StandsOnHardSeventeen" end time: Dec 05 01:27 UTC
+"DealerTurnTest.StandsOnHardSeventeen" time elapsed: 00:00:00
+----------------------------------------------------------
+
+37/63 Testing: DealerTurnTest.StandsOnSoftSeventeen
+37/63 Test: DealerTurnTest.StandsOnSoftSeventeen
+Command: "/home/ubuntu/lab14/build/tests/blackjack_tests" "--gtest_filter=DealerTurnTest.StandsOnSoftSeventeen" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"DealerTurnTest.StandsOnSoftSeventeen" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = DealerTurnTest.StandsOnSoftSeventeen
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from DealerTurnTest
+[ RUN      ] DealerTurnTest.StandsOnSoftSeventeen
+[       OK ] DealerTurnTest.StandsOnSoftSeventeen (0 ms)
+[----------] 1 test from DealerTurnTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"DealerTurnTest.StandsOnSoftSeventeen" end time: Dec 05 01:27 UTC
+"DealerTurnTest.StandsOnSoftSeventeen" time elapsed: 00:00:00
+----------------------------------------------------------
+
+38/63 Testing: DealerTurnTest.KeepsDrawingUntilSeventeenOrMore
+38/63 Test: DealerTurnTest.KeepsDrawingUntilSeventeenOrMore
+Command: "/home/ubuntu/lab14/build/tests/blackjack_tests" "--gtest_filter=DealerTurnTest.KeepsDrawingUntilSeventeenOrMore" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"DealerTurnTest.KeepsDrawingUntilSeventeenOrMore" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = DealerTurnTest.KeepsDrawingUntilSeventeenOrMore
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from DealerTurnTest
+[ RUN      ] DealerTurnTest.KeepsDrawingUntilSeventeenOrMore
+[       OK ] DealerTurnTest.KeepsDrawingUntilSeventeenOrMore (0 ms)
+[----------] 1 test from DealerTurnTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"DealerTurnTest.KeepsDrawingUntilSeventeenOrMore" end time: Dec 05 01:27 UTC
+"DealerTurnTest.KeepsDrawingUntilSeventeenOrMore" time elapsed: 00:00:00
+----------------------------------------------------------
+
+39/63 Testing: SettleTest.PlayerBustLosesEvenIfDealerBusts
+39/63 Test: SettleTest.PlayerBustLosesEvenIfDealerBusts
+Command: "/home/ubuntu/lab14/build/tests/blackjack_tests" "--gtest_filter=SettleTest.PlayerBustLosesEvenIfDealerBusts" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"SettleTest.PlayerBustLosesEvenIfDealerBusts" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = SettleTest.PlayerBustLosesEvenIfDealerBusts
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SettleTest
+[ RUN      ] SettleTest.PlayerBustLosesEvenIfDealerBusts
+[       OK ] SettleTest.PlayerBustLosesEvenIfDealerBusts (0 ms)
+[----------] 1 test from SettleTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"SettleTest.PlayerBustLosesEvenIfDealerBusts" end time: Dec 05 01:27 UTC
+"SettleTest.PlayerBustLosesEvenIfDealerBusts" time elapsed: 00:00:00
+----------------------------------------------------------
+
+40/63 Testing: SettleTest.BlackjackBeatsTwentyOneInThreeCards
+40/63 Test: SettleTest.BlackjackBeatsTwentyOneInThreeCards
+Command: "/home/ubuntu/lab14/build/tests/blackjack_tests" "--gtest_filter=SettleTest.BlackjackBeatsTwentyOneInThreeCards" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"SettleTest.BlackjackBeatsTwentyOneInThreeCards" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = SettleTest.BlackjackBeatsTwentyOneInThreeCards
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SettleTest
+[ RUN      ] SettleTest.BlackjackBeatsTwentyOneInThreeCards
+[       OK ] SettleTest.BlackjackBeatsTwentyOneInThreeCards (0 ms)
+[----------] 1 test from SettleTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"SettleTest.BlackjackBeatsTwentyOneInThreeCards" end time: Dec 05 01:27 UTC
+"SettleTest.BlackjackBeatsTwentyOneInThreeCards" time elapsed: 00:00:00
+----------------------------------------------------------
+
+41/63 Testing: SettleTest.TwoBlackjacksPush
+41/63 Test: SettleTest.TwoBlackjacksPush
+Command: "/home/ubuntu/lab14/build/tests/blackjack_tests" "--gtest_filter=SettleTest.TwoBlackjacksPush" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"SettleTest.TwoBlackjacksPush" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = SettleTest.TwoBlackjacksPush
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SettleTest
+[ RUN      ] SettleTest.TwoBlackjacksPush
+[       OK ] SettleTest.TwoBlackjacksPush (0 ms)
+[----------] 1 test from SettleTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"SettleTest.TwoBlackjacksPush" end time: Dec 05 01:27 UTC
+"SettleTest.TwoBlackjacksPush" time elapsed: 00:00:00
+----------------------------------------------------------
+
+42/63 Testing: SettleTest.ComparesTotals
+42/63 Test: SettleTest.ComparesTotals
+Command: "/home/ubuntu/lab14/build/tests/blackjack_tests" "--gtest_filter=SettleTest.ComparesTotals" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"SettleTest.ComparesTotals" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = SettleTest.ComparesTotals
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SettleTest
+[ RUN      ] SettleTest.ComparesTotals
+[       OK ] SettleTest.ComparesTotals (0 ms)
+[----------] 1 test from SettleTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"SettleTest.ComparesTotals" end time: Dec 05 01:27 UTC
+"SettleTest.ComparesTotals" time elapsed: 00:00:00
+----------------------------------------------------------
+
+43/63 Testing: SettleTest.DealerBustPaysThePlayer
+43/63 Test: SettleTest.DealerBustPaysThePlayer
+Command: "/home/ubuntu/lab14/build/tests/blackjack_tests" "--gtest_filter=SettleTest.DealerBustPaysThePlayer" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"SettleTest.DealerBustPaysThePlayer" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = SettleTest.DealerBustPaysThePlayer
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SettleTest
+[ RUN      ] SettleTest.DealerBustPaysThePlayer
+[       OK ] SettleTest.DealerBustPaysThePlayer (0 ms)
+[----------] 1 test from SettleTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"SettleTest.DealerBustPaysThePlayer" end time: Dec 05 01:27 UTC
+"SettleTest.DealerBustPaysThePlayer" time elapsed: 00:00:00
+----------------------------------------------------------
+
+44/63 Testing: PayoutTest.ThreeToTwoOnBlackjack
+44/63 Test: PayoutTest.ThreeToTwoOnBlackjack
+Command: "/home/ubuntu/lab14/build/tests/blackjack_tests" "--gtest_filter=PayoutTest.ThreeToTwoOnBlackjack" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"PayoutTest.ThreeToTwoOnBlackjack" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = PayoutTest.ThreeToTwoOnBlackjack
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from PayoutTest
+[ RUN      ] PayoutTest.ThreeToTwoOnBlackjack
+[       OK ] PayoutTest.ThreeToTwoOnBlackjack (0 ms)
+[----------] 1 test from PayoutTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"PayoutTest.ThreeToTwoOnBlackjack" end time: Dec 05 01:27 UTC
+"PayoutTest.ThreeToTwoOnBlackjack" time elapsed: 00:00:00
+----------------------------------------------------------
+
+45/63 Testing: GameTest.TitlesComeFromTheDerivedConstructors
+45/63 Test: GameTest.TitlesComeFromTheDerivedConstructors
+Command: "/home/ubuntu/lab14/build/tests/game_tests" "--gtest_filter=GameTest.TitlesComeFromTheDerivedConstructors" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"GameTest.TitlesComeFromTheDerivedConstructors" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = GameTest.TitlesComeFromTheDerivedConstructors
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from GameTest
+[ RUN      ] GameTest.TitlesComeFromTheDerivedConstructors
+[       OK ] GameTest.TitlesComeFromTheDerivedConstructors (0 ms)
+[----------] 1 test from GameTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.06 sec
+----------------------------------------------------------
+Test Passed.
+"GameTest.TitlesComeFromTheDerivedConstructors" end time: Dec 05 01:27 UTC
+"GameTest.TitlesComeFromTheDerivedConstructors" time elapsed: 00:00:00
+----------------------------------------------------------
+
+46/63 Testing: GameTest.NewGamesHaveScoreZeroAndNoPlays
+46/63 Test: GameTest.NewGamesHaveScoreZeroAndNoPlays
+Command: "/home/ubuntu/lab14/build/tests/game_tests" "--gtest_filter=GameTest.NewGamesHaveScoreZeroAndNoPlays" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"GameTest.NewGamesHaveScoreZeroAndNoPlays" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = GameTest.NewGamesHaveScoreZeroAndNoPlays
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from GameTest
+[ RUN      ] GameTest.NewGamesHaveScoreZeroAndNoPlays
+[       OK ] GameTest.NewGamesHaveScoreZeroAndNoPlays (0 ms)
+[----------] 1 test from GameTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"GameTest.NewGamesHaveScoreZeroAndNoPlays" end time: Dec 05 01:27 UTC
+"GameTest.NewGamesHaveScoreZeroAndNoPlays" time elapsed: 00:00:00
+----------------------------------------------------------
+
+47/63 Testing: GameTest.DerivedIsAGame
+47/63 Test: GameTest.DerivedIsAGame
+Command: "/home/ubuntu/lab14/build/tests/game_tests" "--gtest_filter=GameTest.DerivedIsAGame" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"GameTest.DerivedIsAGame" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = GameTest.DerivedIsAGame
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from GameTest
+[ RUN      ] GameTest.DerivedIsAGame
+[       OK ] GameTest.DerivedIsAGame (0 ms)
+[----------] 1 test from GameTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"GameTest.DerivedIsAGame" end time: Dec 05 01:27 UTC
+"GameTest.DerivedIsAGame" time elapsed: 00:00:00
+----------------------------------------------------------
+
+48/63 Testing: GameTest.PlayIsVirtual
+48/63 Test: GameTest.PlayIsVirtual
+Command: "/home/ubuntu/lab14/build/tests/game_tests" "--gtest_filter=GameTest.PlayIsVirtual" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"GameTest.PlayIsVirtual" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = GameTest.PlayIsVirtual
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from GameTest
+[ RUN      ] GameTest.PlayIsVirtual
+[       OK ] GameTest.PlayIsVirtual (0 ms)
+[----------] 1 test from GameTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"GameTest.PlayIsVirtual" end time: Dec 05 01:27 UTC
+"GameTest.PlayIsVirtual" time elapsed: 00:00:00
+----------------------------------------------------------
+
+49/63 Testing: ArcadeTest.DestructorDeletesEveryGameThroughTheBasePointer
+49/63 Test: ArcadeTest.DestructorDeletesEveryGameThroughTheBasePointer
+Command: "/home/ubuntu/lab14/build/tests/arcade_tests" "--gtest_filter=ArcadeTest.DestructorDeletesEveryGameThroughTheBasePointer" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"ArcadeTest.DestructorDeletesEveryGameThroughTheBasePointer" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArcadeTest.DestructorDeletesEveryGameThroughTheBasePointer
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArcadeTest
+[ RUN      ] ArcadeTest.DestructorDeletesEveryGameThroughTheBasePointer
+[       OK ] ArcadeTest.DestructorDeletesEveryGameThroughTheBasePointer (0 ms)
+[----------] 1 test from ArcadeTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArcadeTest.DestructorDeletesEveryGameThroughTheBasePointer" end time: Dec 05 01:27 UTC
+"ArcadeTest.DestructorDeletesEveryGameThroughTheBasePointer" time elapsed: 00:00:00
+----------------------------------------------------------
+
+50/63 Testing: ArcadeTest.RunPlaysTheChosenGameAndPrintsItsScore
+50/63 Test: ArcadeTest.RunPlaysTheChosenGameAndPrintsItsScore
+Command: "/home/ubuntu/lab14/build/tests/arcade_tests" "--gtest_filter=ArcadeTest.RunPlaysTheChosenGameAndPrintsItsScore" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"ArcadeTest.RunPlaysTheChosenGameAndPrintsItsScore" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArcadeTest.RunPlaysTheChosenGameAndPrintsItsScore
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArcadeTest
+[ RUN      ] ArcadeTest.RunPlaysTheChosenGameAndPrintsItsScore
+[       OK ] ArcadeTest.RunPlaysTheChosenGameAndPrintsItsScore (0 ms)
+[----------] 1 test from ArcadeTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArcadeTest.RunPlaysTheChosenGameAndPrintsItsScore" end time: Dec 05 01:27 UTC
+"ArcadeTest.RunPlaysTheChosenGameAndPrintsItsScore" time elapsed: 00:00:00
+----------------------------------------------------------
+
+51/63 Testing: ArcadeTest.BadChoicesDoNotPlayAnything
+51/63 Test: ArcadeTest.BadChoicesDoNotPlayAnything
+Command: "/home/ubuntu/lab14/build/tests/arcade_tests" "--gtest_filter=ArcadeTest.BadChoicesDoNotPlayAnything" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"ArcadeTest.BadChoicesDoNotPlayAnything" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArcadeTest.BadChoicesDoNotPlayAnything
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArcadeTest
+[ RUN      ] ArcadeTest.BadChoicesDoNotPlayAnything
+[       OK ] ArcadeTest.BadChoicesDoNotPlayAnything (0 ms)
+[----------] 1 test from ArcadeTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArcadeTest.BadChoicesDoNotPlayAnything" end time: Dec 05 01:27 UTC
+"ArcadeTest.BadChoicesDoNotPlayAnything" time elapsed: 00:00:00
+----------------------------------------------------------
+
+52/63 Testing: ArcadeTest.RunEndsWhenInputEnds
+52/63 Test: ArcadeTest.RunEndsWhenInputEnds
+Command: "/home/ubuntu/lab14/build/tests/arcade_tests" "--gtest_filter=ArcadeTest.RunEndsWhenInputEnds" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"ArcadeTest.RunEndsWhenInputEnds" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArcadeTest.RunEndsWhenInputEnds
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArcadeTest
+[ RUN      ] ArcadeTest.RunEndsWhenInputEnds
+[       OK ] ArcadeTest.RunEndsWhenInputEnds (0 ms)
+[----------] 1 test from ArcadeTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArcadeTest.RunEndsWhenInputEnds" end time: Dec 05 01:27 UTC
+"ArcadeTest.RunEndsWhenInputEnds" time elapsed: 00:00:00
+----------------------------------------------------------
+
+53/63 Testing: ArcadeTest.AddingMoreThanMaxGamesDoesNotLeakOrCrash
+53/63 Test: ArcadeTest.AddingMoreThanMaxGamesDoesNotLeakOrCrash
+Command: "/home/ubuntu/lab14/build/tests/arcade_tests" "--gtest_filter=ArcadeTest.AddingMoreThanMaxGamesDoesNotLeakOrCrash" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"ArcadeTest.AddingMoreThanMaxGamesDoesNotLeakOrCrash" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArcadeTest.AddingMoreThanMaxGamesDoesNotLeakOrCrash
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArcadeTest
+[ RUN      ] ArcadeTest.AddingMoreThanMaxGamesDoesNotLeakOrCrash
+[       OK ] ArcadeTest.AddingMoreThanMaxGamesDoesNotLeakOrCrash (0 ms)
+[----------] 1 test from ArcadeTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArcadeTest.AddingMoreThanMaxGamesDoesNotLeakOrCrash" end time: Dec 05 01:27 UTC
+"ArcadeTest.AddingMoreThanMaxGamesDoesNotLeakOrCrash" time elapsed: 00:00:00
+----------------------------------------------------------
+
+54/63 Testing: ArcadeTest.FinishedGamesAreRecordedAndAppearInHighScores
+54/63 Test: ArcadeTest.FinishedGamesAreRecordedAndAppearInHighScores
+Command: "/home/ubuntu/lab14/build/tests/arcade_tests" "--gtest_filter=ArcadeTest.FinishedGamesAreRecordedAndAppearInHighScores" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"ArcadeTest.FinishedGamesAreRecordedAndAppearInHighScores" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArcadeTest.FinishedGamesAreRecordedAndAppearInHighScores
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArcadeTest
+[ RUN      ] ArcadeTest.FinishedGamesAreRecordedAndAppearInHighScores
+[       OK ] ArcadeTest.FinishedGamesAreRecordedAndAppearInHighScores (0 ms)
+[----------] 1 test from ArcadeTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArcadeTest.FinishedGamesAreRecordedAndAppearInHighScores" end time: Dec 05 01:27 UTC
+"ArcadeTest.FinishedGamesAreRecordedAndAppearInHighScores" time elapsed: 00:00:00
+----------------------------------------------------------
+
+55/63 Testing: MonsterTest.DamageDependsOnTheKindThroughAMonsterPointer
+55/63 Test: MonsterTest.DamageDependsOnTheKindThroughAMonsterPointer
+Command: "/home/ubuntu/lab14/build/tests/monster_tests" "--gtest_filter=MonsterTest.DamageDependsOnTheKindThroughAMonsterPointer" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"MonsterTest.DamageDependsOnTheKindThroughAMonsterPointer" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = MonsterTest.DamageDependsOnTheKindThroughAMonsterPointer
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MonsterTest
+[ RUN      ] MonsterTest.DamageDependsOnTheKindThroughAMonsterPointer
+[       OK ] MonsterTest.DamageDependsOnTheKindThroughAMonsterPointer (0 ms)
+[----------] 1 test from MonsterTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.06 sec
+----------------------------------------------------------
+Test Passed.
+"MonsterTest.DamageDependsOnTheKindThroughAMonsterPointer" end time: Dec 05 01:27 UTC
+"MonsterTest.DamageDependsOnTheKindThroughAMonsterPointer" time elapsed: 00:00:00
+----------------------------------------------------------
+
+56/63 Testing: MonsterTest.TakeDamageStopsAtZero
+56/63 Test: MonsterTest.TakeDamageStopsAtZero
+Command: "/home/ubuntu/lab14/build/tests/monster_tests" "--gtest_filter=MonsterTest.TakeDamageStopsAtZero" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"MonsterTest.TakeDamageStopsAtZero" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = MonsterTest.TakeDamageStopsAtZero
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MonsterTest
+[ RUN      ] MonsterTest.TakeDamageStopsAtZero
+[       OK ] MonsterTest.TakeDamageStopsAtZero (0 ms)
+[----------] 1 test from MonsterTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"MonsterTest.TakeDamageStopsAtZero" end time: Dec 05 01:27 UTC
+"MonsterTest.TakeDamageStopsAtZero" time elapsed: 00:00:00
+----------------------------------------------------------
+
+57/63 Testing: MonsterTest.TrollOverridesDescribe
+57/63 Test: MonsterTest.TrollOverridesDescribe
+Command: "/home/ubuntu/lab14/build/tests/monster_tests" "--gtest_filter=MonsterTest.TrollOverridesDescribe" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"MonsterTest.TrollOverridesDescribe" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = MonsterTest.TrollOverridesDescribe
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MonsterTest
+[ RUN      ] MonsterTest.TrollOverridesDescribe
+[       OK ] MonsterTest.TrollOverridesDescribe (0 ms)
+[----------] 1 test from MonsterTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"MonsterTest.TrollOverridesDescribe" end time: Dec 05 01:27 UTC
+"MonsterTest.TrollOverridesDescribe" time elapsed: 00:00:00
+----------------------------------------------------------
+
+58/63 Testing: MonsterTest.RoomOwnsItsMonster
+58/63 Test: MonsterTest.RoomOwnsItsMonster
+Command: "/home/ubuntu/lab14/build/tests/monster_tests" "--gtest_filter=MonsterTest.RoomOwnsItsMonster" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"MonsterTest.RoomOwnsItsMonster" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = MonsterTest.RoomOwnsItsMonster
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MonsterTest
+[ RUN      ] MonsterTest.RoomOwnsItsMonster
+[       OK ] MonsterTest.RoomOwnsItsMonster (0 ms)
+[----------] 1 test from MonsterTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"MonsterTest.RoomOwnsItsMonster" end time: Dec 05 01:27 UTC
+"MonsterTest.RoomOwnsItsMonster" time elapsed: 00:00:00
+----------------------------------------------------------
+
+59/63 Testing: SortingTest.SelectionSortPutsHighScoresFirst
+59/63 Test: SortingTest.SelectionSortPutsHighScoresFirst
+Command: "/home/ubuntu/lab14/build/tests/sorting_tests" "--gtest_filter=SortingTest.SelectionSortPutsHighScoresFirst" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"SortingTest.SelectionSortPutsHighScoresFirst" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = SortingTest.SelectionSortPutsHighScoresFirst
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SortingTest
+[ RUN      ] SortingTest.SelectionSortPutsHighScoresFirst
+[       OK ] SortingTest.SelectionSortPutsHighScoresFirst (0 ms)
+[----------] 1 test from SortingTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"SortingTest.SelectionSortPutsHighScoresFirst" end time: Dec 05 01:27 UTC
+"SortingTest.SelectionSortPutsHighScoresFirst" time elapsed: 00:00:00
+----------------------------------------------------------
+
+60/63 Testing: SortingTest.LinearSearchFindsTheFirstMatchAndCounts
+60/63 Test: SortingTest.LinearSearchFindsTheFirstMatchAndCounts
+Command: "/home/ubuntu/lab14/build/tests/sorting_tests" "--gtest_filter=SortingTest.LinearSearchFindsTheFirstMatchAndCounts" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"SortingTest.LinearSearchFindsTheFirstMatchAndCounts" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = SortingTest.LinearSearchFindsTheFirstMatchAndCounts
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SortingTest
+[ RUN      ] SortingTest.LinearSearchFindsTheFirstMatchAndCounts
+[       OK ] SortingTest.LinearSearchFindsTheFirstMatchAndCounts (0 ms)
+[----------] 1 test from SortingTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"SortingTest.LinearSearchFindsTheFirstMatchAndCounts" end time: Dec 05 01:27 UTC
+"SortingTest.LinearSearchFindsTheFirstMatchAndCounts" time elapsed: 00:00:00
+----------------------------------------------------------
+
+61/63 Testing: SortingTest.EmptyArray
+61/63 Test: SortingTest.EmptyArray
+Command: "/home/ubuntu/lab14/build/tests/sorting_tests" "--gtest_filter=SortingTest.EmptyArray" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"SortingTest.EmptyArray" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = SortingTest.EmptyArray
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SortingTest
+[ RUN      ] SortingTest.EmptyArray
+[       OK ] SortingTest.EmptyArray (0 ms)
+[----------] 1 test from SortingTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"SortingTest.EmptyArray" end time: Dec 05 01:27 UTC
+"SortingTest.EmptyArray" time elapsed: 00:00:00
+----------------------------------------------------------
+
+62/63 Testing: SortingTest.DuplicateScores
+62/63 Test: SortingTest.DuplicateScores
+Command: "/home/ubuntu/lab14/build/tests/sorting_tests" "--gtest_filter=SortingTest.DuplicateScores" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"SortingTest.DuplicateScores" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = SortingTest.DuplicateScores
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SortingTest
+[ RUN      ] SortingTest.DuplicateScores
+[       OK ] SortingTest.DuplicateScores (0 ms)
+[----------] 1 test from SortingTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"SortingTest.DuplicateScores" end time: Dec 05 01:27 UTC
+"SortingTest.DuplicateScores" time elapsed: 00:00:00
+----------------------------------------------------------
+
+63/63 Testing: SortingTest.BinarySearchSizesZeroThroughEight
+63/63 Test: SortingTest.BinarySearchSizesZeroThroughEight
+Command: "/home/ubuntu/lab14/build/tests/sorting_tests" "--gtest_filter=SortingTest.BinarySearchSizesZeroThroughEight" "--gtest_also_run_disabled_tests"
+Directory: /home/ubuntu/lab14/build/tests
+"SortingTest.BinarySearchSizesZeroThroughEight" start time: Dec 05 01:27 UTC
+Output:
+----------------------------------------------------------
+Running main() from /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = SortingTest.BinarySearchSizesZeroThroughEight
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SortingTest
+[ RUN      ] SortingTest.BinarySearchSizesZeroThroughEight
+[       OK ] SortingTest.BinarySearchSizesZeroThroughEight (0 ms)
+[----------] 1 test from SortingTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"SortingTest.BinarySearchSizesZeroThroughEight" end time: Dec 05 01:27 UTC
+"SortingTest.BinarySearchSizesZeroThroughEight" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 05 01:27 UTC

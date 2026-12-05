@@ -1,0 +1,236 @@
+[
+{
+  "directory": "/home/ubuntu/lab14/build",
+  "command": "/usr/bin/c++  -I/home/ubuntu/lab14/include -g -std=c++20 -Wall -Wextra -o CMakeFiles/arcade_lib.dir/src/arcade.cpp.o -c /home/ubuntu/lab14/src/arcade.cpp",
+  "file": "/home/ubuntu/lab14/src/arcade.cpp",
+  "output": "CMakeFiles/arcade_lib.dir/src/arcade.cpp.o"
+},
+{
+  "directory": "/home/ubuntu/lab14/build",
+  "command": "/usr/bin/c++  -I/home/ubuntu/lab14/include -g -std=c++20 -Wall -Wextra -o CMakeFiles/arcade_lib.dir/src/blackjack.cpp.o -c /home/ubuntu/lab14/src/blackjack.cpp",
+  "file": "/home/ubuntu/lab14/src/blackjack.cpp",
+  "output": "CMakeFiles/arcade_lib.dir/src/blackjack.cpp.o"
+},
+{
+  "directory": "/home/ubuntu/lab14/build",
+  "command": "/usr/bin/c++  -I/home/ubuntu/lab14/include -g -std=c++20 -Wall -Wextra -o CMakeFiles/arcade_lib.dir/src/blackjack_game.cpp.o -c /home/ubuntu/lab14/src/blackjack_game.cpp",
+  "file": "/home/ubuntu/lab14/src/blackjack_game.cpp",
+  "output": "CMakeFiles/arcade_lib.dir/src/blackjack_game.cpp.o"
+},
+{
+  "directory": "/home/ubuntu/lab14/build",
+  "command": "/usr/bin/c++  -I/home/ubuntu/lab14/include -g -std=c++20 -Wall -Wextra -o CMakeFiles/arcade_lib.dir/src/board.cpp.o -c /home/ubuntu/lab14/src/board.cpp",
+  "file": "/home/ubuntu/lab14/src/board.cpp",
+  "output": "CMakeFiles/arcade_lib.dir/src/board.cpp.o"
+},
+{
+  "directory": "/home/ubuntu/lab14/build",
+  "command": "/usr/bin/c++  -I/home/ubuntu/lab14/include -g -std=c++20 -Wall -Wextra -o CMakeFiles/arcade_lib.dir/src/card.cpp.o -c /home/ubuntu/lab14/src/card.cpp",
+  "file": "/home/ubuntu/lab14/src/card.cpp",
+  "output": "CMakeFiles/arcade_lib.dir/src/card.cpp.o"
+},
+{
+  "directory": "/home/ubuntu/lab14/build",
+  "command": "/usr/bin/c++  -I/home/ubuntu/lab14/include -g -std=c++20 -Wall -Wextra -o CMakeFiles/arcade_lib.dir/src/deck.cpp.o -c /home/ubuntu/lab14/src/deck.cpp",
+  "file": "/home/ubuntu/lab14/src/deck.cpp",
+  "output": "CMakeFiles/arcade_lib.dir/src/deck.cpp.o"
+},
+{
+  "directory": "/home/ubuntu/lab14/build",
+  "command": "/usr/bin/c++  -I/home/ubuntu/lab14/include -g -std=c++20 -Wall -Wextra -o CMakeFiles/arcade_lib.dir/src/direction.cpp.o -c /home/ubuntu/lab14/src/direction.cpp",
+  "file": "/home/ubuntu/lab14/src/direction.cpp",
+  "output": "CMakeFiles/arcade_lib.dir/src/direction.cpp.o"
+},
+{
+  "directory": "/home/ubuntu/lab14/build",
+  "command": "/usr/bin/c++  -I/home/ubuntu/lab14/include -g -std=c++20 -Wall -Wextra -o CMakeFiles/arcade_lib.dir/src/dungeon.cpp.o -c /home/ubuntu/lab14/src/dungeon.cpp",
+  "file": "/home/ubuntu/lab14/src/dungeon.cpp",
+  "output": "CMakeFiles/arcade_lib.dir/src/dungeon.cpp.o"
+},
+{
+  "directory": "/home/ubuntu/lab14/build",
+  "command": "/usr/bin/c++  -I/home/ubuntu/lab14/include -g -std=c++20 -Wall -Wextra -o CMakeFiles/arcade_lib.dir/src/dungeon_game.cpp.o -c /home/ubuntu/lab14/src/dungeon_game.cpp",
+  "file": "/home/ubuntu/lab14/src/dungeon_game.cpp",
+  "output": "CMakeFiles/arcade_lib.dir/src/dungeon_game.cpp.o"
+},
+{
+  "directory": "/home/ubuntu/lab14/build",
+  "command": "/usr/bin/c++  -I/home/ubuntu/lab14/include -g -std=c++20 -Wall -Wextra -o CMakeFiles/arcade_lib.dir/src/game.cpp.o -c /home/ubuntu/lab14/src/game.cpp",
+  "file": "/home/ubuntu/lab14/src/game.cpp",
+  "output": "CMakeFiles/arcade_lib.dir/src/game.cpp.o"
+},
+{
+  "directory": "/home/ubuntu/lab14/build",
+  "command": "/usr/bin/c++  -I/home/ubuntu/lab14/include -g -std=c++20 -Wall -Wextra -o CMakeFiles/arcade_lib.dir/src/goblin.cpp.o -c /home/ubuntu/lab14/src/goblin.cpp",
+  "file": "/home/ubuntu/lab14/src/goblin.cpp",
+  "output": "CMakeFiles/arcade_lib.dir/src/goblin.cpp.o"
+},
+{
+  "directory": "/home/ubuntu/lab14/build",
+  "command": "/usr/bin/c++  -I/home/ubuntu/lab14/include -g -std=c++20 -Wall -Wextra -o CMakeFiles/arcade_lib.dir/src/hand.cpp.o -c /home/ubuntu/lab14/src/hand.cpp",
+  "file": "/home/ubuntu/lab14/src/hand.cpp",
+  "output": "CMakeFiles/arcade_lib.dir/src/hand.cpp.o"
+},
+{
+  "directory": "/home/ubuntu/lab14/build",
+  "command": "/usr/bin/c++  -I/home/ubuntu/lab14/include -g -std=c++20 -Wall -Wextra -o CMakeFiles/arcade_lib.dir/src/leaderboard.cpp.o -c /home/ubuntu/lab14/src/leaderboard.cpp",
+  "file": "/home/ubuntu/lab14/src/leaderboard.cpp",
+  "output": "CMakeFiles/arcade_lib.dir/src/leaderboard.cpp.o"
+},
+{
+  "directory": "/home/ubuntu/lab14/build",
+  "command": "/usr/bin/c++  -I/home/ubuntu/lab14/include -g -std=c++20 -Wall -Wextra -o CMakeFiles/arcade_lib.dir/src/hangman.cpp.o -c /home/ubuntu/lab14/src/hangman.cpp",
+  "file": "/home/ubuntu/lab14/src/hangman.cpp",
+  "output": "CMakeFiles/arcade_lib.dir/src/hangman.cpp.o"
+},
+{
+  "directory": "/home/ubuntu/lab14/build",
+  "command": "/usr/bin/c++  -I/home/ubuntu/lab14/include -g -std=c++20 -Wall -Wextra -o CMakeFiles/arcade_lib.dir/src/hangman_game.cpp.o -c /home/ubuntu/lab14/src/hangman_game.cpp",
+  "file": "/home/ubuntu/lab14/src/hangman_game.cpp",
+  "output": "CMakeFiles/arcade_lib.dir/src/hangman_game.cpp.o"
+},
+{
+  "directory": "/home/ubuntu/lab14/build",
+  "command": "/usr/bin/c++  -I/home/ubuntu/lab14/include -g -std=c++20 -Wall -Wextra -o CMakeFiles/arcade_lib.dir/src/input.cpp.o -c /home/ubuntu/lab14/src/input.cpp",
+  "file": "/home/ubuntu/lab14/src/input.cpp",
+  "output": "CMakeFiles/arcade_lib.dir/src/input.cpp.o"
+},
+{
+  "directory": "/home/ubuntu/lab14/build",
+  "command": "/usr/bin/c++  -I/home/ubuntu/lab14/include -g -std=c++20 -Wall -Wextra -o CMakeFiles/arcade_lib.dir/src/item.cpp.o -c /home/ubuntu/lab14/src/item.cpp",
+  "file": "/home/ubuntu/lab14/src/item.cpp",
+  "output": "CMakeFiles/arcade_lib.dir/src/item.cpp.o"
+},
+{
+  "directory": "/home/ubuntu/lab14/build",
+  "command": "/usr/bin/c++  -I/home/ubuntu/lab14/include -g -std=c++20 -Wall -Wextra -o CMakeFiles/arcade_lib.dir/src/minesweeper.cpp.o -c /home/ubuntu/lab14/src/minesweeper.cpp",
+  "file": "/home/ubuntu/lab14/src/minesweeper.cpp",
+  "output": "CMakeFiles/arcade_lib.dir/src/minesweeper.cpp.o"
+},
+{
+  "directory": "/home/ubuntu/lab14/build",
+  "command": "/usr/bin/c++  -I/home/ubuntu/lab14/include -g -std=c++20 -Wall -Wextra -o CMakeFiles/arcade_lib.dir/src/monster.cpp.o -c /home/ubuntu/lab14/src/monster.cpp",
+  "file": "/home/ubuntu/lab14/src/monster.cpp",
+  "output": "CMakeFiles/arcade_lib.dir/src/monster.cpp.o"
+},
+{
+  "directory": "/home/ubuntu/lab14/build",
+  "command": "/usr/bin/c++  -I/home/ubuntu/lab14/include -g -std=c++20 -Wall -Wextra -o CMakeFiles/arcade_lib.dir/src/minesweeper_game.cpp.o -c /home/ubuntu/lab14/src/minesweeper_game.cpp",
+  "file": "/home/ubuntu/lab14/src/minesweeper_game.cpp",
+  "output": "CMakeFiles/arcade_lib.dir/src/minesweeper_game.cpp.o"
+},
+{
+  "directory": "/home/ubuntu/lab14/build",
+  "command": "/usr/bin/c++  -I/home/ubuntu/lab14/include -g -std=c++20 -Wall -Wextra -o CMakeFiles/arcade_lib.dir/src/player.cpp.o -c /home/ubuntu/lab14/src/player.cpp",
+  "file": "/home/ubuntu/lab14/src/player.cpp",
+  "output": "CMakeFiles/arcade_lib.dir/src/player.cpp.o"
+},
+{
+  "directory": "/home/ubuntu/lab14/build",
+  "command": "/usr/bin/c++  -I/home/ubuntu/lab14/include -g -std=c++20 -Wall -Wextra -o CMakeFiles/arcade_lib.dir/src/room.cpp.o -c /home/ubuntu/lab14/src/room.cpp",
+  "file": "/home/ubuntu/lab14/src/room.cpp",
+  "output": "CMakeFiles/arcade_lib.dir/src/room.cpp.o"
+},
+{
+  "directory": "/home/ubuntu/lab14/build",
+  "command": "/usr/bin/c++  -I/home/ubuntu/lab14/include -g -std=c++20 -Wall -Wextra -o CMakeFiles/arcade_lib.dir/src/sorting.cpp.o -c /home/ubuntu/lab14/src/sorting.cpp",
+  "file": "/home/ubuntu/lab14/src/sorting.cpp",
+  "output": "CMakeFiles/arcade_lib.dir/src/sorting.cpp.o"
+},
+{
+  "directory": "/home/ubuntu/lab14/build",
+  "command": "/usr/bin/c++  -I/home/ubuntu/lab14/include -g -std=c++20 -Wall -Wextra -o CMakeFiles/arcade_lib.dir/src/troll.cpp.o -c /home/ubuntu/lab14/src/troll.cpp",
+  "file": "/home/ubuntu/lab14/src/troll.cpp",
+  "output": "CMakeFiles/arcade_lib.dir/src/troll.cpp.o"
+},
+{
+  "directory": "/home/ubuntu/lab14/build",
+  "command": "/usr/bin/c++  -I/home/ubuntu/lab14/include -g -std=c++20 -Wall -Wextra -o CMakeFiles/arcade.dir/app/main.cpp.o -c /home/ubuntu/lab14/app/main.cpp",
+  "file": "/home/ubuntu/lab14/app/main.cpp",
+  "output": "CMakeFiles/arcade.dir/app/main.cpp.o"
+},
+{
+  "directory": "/home/ubuntu/lab14/build",
+  "command": "/usr/bin/c++  -I/home/ubuntu/lab14/include -g -std=c++20 -Wall -Wextra -o CMakeFiles/analysis_main.dir/app/analysis_main.cpp.o -c /home/ubuntu/lab14/app/analysis_main.cpp",
+  "file": "/home/ubuntu/lab14/app/analysis_main.cpp",
+  "output": "CMakeFiles/analysis_main.dir/app/analysis_main.cpp.o"
+},
+{
+  "directory": "/home/ubuntu/lab14/build/tests",
+  "command": "/usr/bin/c++  -I/home/ubuntu/lab14/include -isystem /home/ubuntu/lab14/build/_deps/googletest-src/googletest/include -isystem /home/ubuntu/lab14/build/_deps/googletest-src/googletest -g -std=c++20 -Wall -Wextra -o CMakeFiles/minesweeper_tests.dir/test_board.cpp.o -c /home/ubuntu/lab14/tests/test_board.cpp",
+  "file": "/home/ubuntu/lab14/tests/test_board.cpp",
+  "output": "tests/CMakeFiles/minesweeper_tests.dir/test_board.cpp.o"
+},
+{
+  "directory": "/home/ubuntu/lab14/build/tests",
+  "command": "/usr/bin/c++  -I/home/ubuntu/lab14/include -isystem /home/ubuntu/lab14/build/_deps/googletest-src/googletest/include -isystem /home/ubuntu/lab14/build/_deps/googletest-src/googletest -g -std=c++20 -Wall -Wextra -o CMakeFiles/score_tests.dir/test_scores.cpp.o -c /home/ubuntu/lab14/tests/test_scores.cpp",
+  "file": "/home/ubuntu/lab14/tests/test_scores.cpp",
+  "output": "tests/CMakeFiles/score_tests.dir/test_scores.cpp.o"
+},
+{
+  "directory": "/home/ubuntu/lab14/build/tests",
+  "command": "/usr/bin/c++  -I/home/ubuntu/lab14/include -isystem /home/ubuntu/lab14/build/_deps/googletest-src/googletest/include -isystem /home/ubuntu/lab14/build/_deps/googletest-src/googletest -g -std=c++20 -Wall -Wextra -o CMakeFiles/deck_tests.dir/test_deck.cpp.o -c /home/ubuntu/lab14/tests/test_deck.cpp",
+  "file": "/home/ubuntu/lab14/tests/test_deck.cpp",
+  "output": "tests/CMakeFiles/deck_tests.dir/test_deck.cpp.o"
+},
+{
+  "directory": "/home/ubuntu/lab14/build/tests",
+  "command": "/usr/bin/c++  -I/home/ubuntu/lab14/include -isystem /home/ubuntu/lab14/build/_deps/googletest-src/googletest/include -isystem /home/ubuntu/lab14/build/_deps/googletest-src/googletest -g -std=c++20 -Wall -Wextra -o CMakeFiles/hand_tests.dir/test_hand.cpp.o -c /home/ubuntu/lab14/tests/test_hand.cpp",
+  "file": "/home/ubuntu/lab14/tests/test_hand.cpp",
+  "output": "tests/CMakeFiles/hand_tests.dir/test_hand.cpp.o"
+},
+{
+  "directory": "/home/ubuntu/lab14/build/tests",
+  "command": "/usr/bin/c++  -I/home/ubuntu/lab14/include -isystem /home/ubuntu/lab14/build/_deps/googletest-src/googletest/include -isystem /home/ubuntu/lab14/build/_deps/googletest-src/googletest -g -std=c++20 -Wall -Wextra -o CMakeFiles/blackjack_tests.dir/test_blackjack.cpp.o -c /home/ubuntu/lab14/tests/test_blackjack.cpp",
+  "file": "/home/ubuntu/lab14/tests/test_blackjack.cpp",
+  "output": "tests/CMakeFiles/blackjack_tests.dir/test_blackjack.cpp.o"
+},
+{
+  "directory": "/home/ubuntu/lab14/build/tests",
+  "command": "/usr/bin/c++  -I/home/ubuntu/lab14/include -isystem /home/ubuntu/lab14/build/_deps/googletest-src/googletest/include -isystem /home/ubuntu/lab14/build/_deps/googletest-src/googletest -g -std=c++20 -Wall -Wextra -o CMakeFiles/game_tests.dir/test_game.cpp.o -c /home/ubuntu/lab14/tests/test_game.cpp",
+  "file": "/home/ubuntu/lab14/tests/test_game.cpp",
+  "output": "tests/CMakeFiles/game_tests.dir/test_game.cpp.o"
+},
+{
+  "directory": "/home/ubuntu/lab14/build/tests",
+  "command": "/usr/bin/c++  -I/home/ubuntu/lab14/include -isystem /home/ubuntu/lab14/build/_deps/googletest-src/googletest/include -isystem /home/ubuntu/lab14/build/_deps/googletest-src/googletest -g -std=c++20 -Wall -Wextra -o CMakeFiles/arcade_tests.dir/test_arcade.cpp.o -c /home/ubuntu/lab14/tests/test_arcade.cpp",
+  "file": "/home/ubuntu/lab14/tests/test_arcade.cpp",
+  "output": "tests/CMakeFiles/arcade_tests.dir/test_arcade.cpp.o"
+},
+{
+  "directory": "/home/ubuntu/lab14/build/tests",
+  "command": "/usr/bin/c++  -I/home/ubuntu/lab14/include -isystem /home/ubuntu/lab14/build/_deps/googletest-src/googletest/include -isystem /home/ubuntu/lab14/build/_deps/googletest-src/googletest -g -std=c++20 -Wall -Wextra -o CMakeFiles/monster_tests.dir/test_monster.cpp.o -c /home/ubuntu/lab14/tests/test_monster.cpp",
+  "file": "/home/ubuntu/lab14/tests/test_monster.cpp",
+  "output": "tests/CMakeFiles/monster_tests.dir/test_monster.cpp.o"
+},
+{
+  "directory": "/home/ubuntu/lab14/build/tests",
+  "command": "/usr/bin/c++  -I/home/ubuntu/lab14/include -isystem /home/ubuntu/lab14/build/_deps/googletest-src/googletest/include -isystem /home/ubuntu/lab14/build/_deps/googletest-src/googletest -g -std=c++20 -Wall -Wextra -o CMakeFiles/sorting_tests.dir/test_sorting.cpp.o -c /home/ubuntu/lab14/tests/test_sorting.cpp",
+  "file": "/home/ubuntu/lab14/tests/test_sorting.cpp",
+  "output": "tests/CMakeFiles/sorting_tests.dir/test_sorting.cpp.o"
+},
+{
+  "directory": "/home/ubuntu/lab14/build/_deps/googletest-build/googlemock",
+  "command": "/usr/bin/c++  -I/home/ubuntu/lab14/build/_deps/googletest-src/googlemock/include -I/home/ubuntu/lab14/build/_deps/googletest-src/googlemock -isystem /home/ubuntu/lab14/build/_deps/googletest-src/googletest/include -isystem /home/ubuntu/lab14/build/_deps/googletest-src/googletest -g -std=c++20 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -Wall -Wextra -o CMakeFiles/gmock.dir/src/gmock-all.cc.o -c /home/ubuntu/lab14/build/_deps/googletest-src/googlemock/src/gmock-all.cc",
+  "file": "/home/ubuntu/lab14/build/_deps/googletest-src/googlemock/src/gmock-all.cc",
+  "output": "_deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.o"
+},
+{
+  "directory": "/home/ubuntu/lab14/build/_deps/googletest-build/googlemock",
+  "command": "/usr/bin/c++  -isystem /home/ubuntu/lab14/build/_deps/googletest-src/googlemock/include -isystem /home/ubuntu/lab14/build/_deps/googletest-src/googlemock -isystem /home/ubuntu/lab14/build/_deps/googletest-src/googletest/include -isystem /home/ubuntu/lab14/build/_deps/googletest-src/googletest -g -std=c++20 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -Wall -Wextra -o CMakeFiles/gmock_main.dir/src/gmock_main.cc.o -c /home/ubuntu/lab14/build/_deps/googletest-src/googlemock/src/gmock_main.cc",
+  "file": "/home/ubuntu/lab14/build/_deps/googletest-src/googlemock/src/gmock_main.cc",
+  "output": "_deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.o"
+},
+{
+  "directory": "/home/ubuntu/lab14/build/_deps/googletest-build/googletest",
+  "command": "/usr/bin/c++  -I/home/ubuntu/lab14/build/_deps/googletest-src/googletest/include -I/home/ubuntu/lab14/build/_deps/googletest-src/googletest -g -std=c++20 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -Wall -Wextra -o CMakeFiles/gtest.dir/src/gtest-all.cc.o -c /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest-all.cc",
+  "file": "/home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest-all.cc",
+  "output": "_deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.o"
+},
+{
+  "directory": "/home/ubuntu/lab14/build/_deps/googletest-build/googletest",
+  "command": "/usr/bin/c++  -isystem /home/ubuntu/lab14/build/_deps/googletest-src/googletest/include -isystem /home/ubuntu/lab14/build/_deps/googletest-src/googletest -g -std=c++20 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -Wall -Wextra -o CMakeFiles/gtest_main.dir/src/gtest_main.cc.o -c /home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc",
+  "file": "/home/ubuntu/lab14/build/_deps/googletest-src/googletest/src/gtest_main.cc",
+  "output": "_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o"
+}
+]

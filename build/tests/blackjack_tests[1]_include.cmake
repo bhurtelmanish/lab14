@@ -1,0 +1,5 @@
+if(EXISTS "/home/ubuntu/lab14/build/tests/blackjack_tests[1]_tests.cmake")
+  include("/home/ubuntu/lab14/build/tests/blackjack_tests[1]_tests.cmake")
+else()
+  add_test(blackjack_tests_NOT_BUILT blackjack_tests_NOT_BUILT)
+endif()

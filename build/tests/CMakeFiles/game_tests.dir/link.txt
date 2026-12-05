@@ -1,0 +1,1 @@
+/usr/bin/c++ -g CMakeFiles/game_tests.dir/test_game.cpp.o -o game_tests  ../libarcade_lib.a ../lib/libgtest_main.a ../lib/libgtest.a 
